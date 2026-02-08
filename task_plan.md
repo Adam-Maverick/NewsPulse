@@ -120,18 +120,38 @@
 
 ---
 
-## 🟢 Phase 5: Trigger (READY TO START)
+## ✅ Phase 5: Trigger (INFRASTRUCTURE COMPLETE)
 
-### Deployment Tasks
+### Deployment Tasks - Created
+- [x] Create GitHub Actions workflow (`.github/workflows/daily-run.yml`)
+- [x] Create `requirements.txt` for CI dependencies
+- [x] Create `vercel.json` configuration
+- [x] Create `DEPLOYMENT.md` guide
+- [ ] Push to GitHub repository
+- [ ] Configure GitHub repository secrets (5 env vars)
 - [ ] Deploy dashboard to Vercel
-- [ ] Configure environment variables in Vercel:
-  - `NEXT_PUBLIC_SUPABASE_URL`
-  - `NEXT_PUBLIC_SUPABASE_KEY`
-- [ ] Set up GitHub Actions workflow for daily fetch
-- [ ] Configure repository secrets (5 env vars)
-- [ ] Schedule cron job (daily at 9 AM UTC)
+- [ ] Configure Vercel environment variables
 - [ ] Test end-to-end pipeline in production
-- [ ] Finalize Maintenance Log in `gemini.md`
+
+### User Actions Required
+
+1. **Create GitHub repo** at https://github.com/new
+2. **Push code**:
+   ```bash
+   git remote add origin https://github.com/YOUR_USERNAME/newspulse.git
+   git branch -M main
+   git push -u origin main
+   ```
+3. **Add GitHub Secrets** (Settings > Secrets > Actions):
+   - `SUPABASE_URL`, `SUPABASE_KEY`, `RESEND_API_KEY`, `EMAIL_RECIPIENT`, `GROQ_API_KEY`
+4. **Deploy to Vercel**:
+   ```bash
+   npm i -g vercel
+   vercel --prod
+   ```
+   Set env vars: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_KEY`
+
+See `DEPLOYMENT.md` for full instructions.
 
 ---
 
