@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "name": "newspulse-dashboard",
+  "framework": null,
+  "outputDirectory": "dashboard/dist",
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ],
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "@next_public_supabase_url",
+    "NEXT_PUBLIC_SUPABASE_KEY": "@next_public_supabase_key"
+  }
+}
